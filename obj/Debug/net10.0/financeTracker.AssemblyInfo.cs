@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("financeTracker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+070f9e517b4aef260868f9fa69c0a925b3786473")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bd2f95b0540b42710002f74656e914060350982e")]
 [assembly: System.Reflection.AssemblyProductAttribute("financeTracker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("financeTracker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
